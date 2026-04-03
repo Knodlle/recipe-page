@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Young+Serif&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: hsl(30, 54%, 90%);
+    font-family: "Outfit", sans-serif;
+}
+
+.container{
+    background-color: #fff;
+    max-width: 700px;
+    width: 100%;
+    padding: 30px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+
+.recipe-img img{
+    width: 100%;
+    border-radius: 10px;
+}
+
+
+h1, h2{
+    font-family: "Young Serif", serif;
+    font-weight: 400;
+}
+
+h2{
+    color: hsl(14, 45%, 36%);
+    margin-bottom: 10px;
+}
+
+.description{
+    color: hsl(30, 10%, 34%);
+    line-height: 1.6;
+}
+
+.recipe-prep-time{
+    background-color: hsl(330, 100%, 98%);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.recipe-prep-time h3{
+    color: hsl(332, 51%, 32%);
+    margin-bottom: 10px;
+}
+
+.recipe-prep-time ul{
+    padding-left: 20px;
+}
+
+.recipe-prep-time li{
+    margin-bottom: 5px;
+}
+.recipe-prep-time span{
+    font-weight: 700;
+}
+.ingredients{
+    padding-left: 20px;
+}
+
+.ingredients li{
+    margin-bottom: 5px;
+}
+
+.instructions{
+    padding-left: 20px;
+}
+
+.instructions li{
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
+
+.instructions span{
+    font-weight: 700;
+}
+
+hr{
+    border: none;
+    border-top: 1px solid hsl(30, 18%, 87%);
+}
+
+.recipe-nutrition p{
+    margin-bottom: 10px;
+    color: hsl(30, 10%, 34%);
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td{
+    padding: 10px 0;
+    border-bottom: 1px solid hsl(30, 18%, 87%);
+}
+
+td:last-child{
+    color: hsl(14, 45%, 36%);
+    font-weight: 700;
+}
+
+/* MOBILE */
+@media (max-width: 600px){
+    .container{
+        padding: 20px;
+        border-radius: 0;
+    }
+
+    body{
+        align-items: flex-start;
+    }
+}
